@@ -66,7 +66,7 @@ sudo systemctl enable mariadb
 ## Step 4: Create the HTML Signup Form
 sudo nano /usr/share/nginx/html/index.html
 
-Paste the following code: <a href="./index.html"> Signup.html</a>
+Paste the following code: <a href="./index.html"> index.html</a>
 
 * Save and exit the file.
 
@@ -74,7 +74,7 @@ Paste the following code: <a href="./index.html"> Signup.html</a>
 
 sudo nano /usr/share/nginx/html/register.php
 
-* Paste the following code:<a href="./register.php"> Submit.php</a>
+* Paste the following code:<a href="./register.php"> register.php</a>
 
 * Save and exit the file.
 
@@ -131,4 +131,5 @@ __Database Records:__
 ![db](./images/Screenshot%20(42).png)
 
 ## Conclusion
+
 This project demonstrates how to build and deploy a fully functional registration system on AWS EC2 using the LEMP stack (Linux, Nginx, MySQL, PHP).
